@@ -1,0 +1,220 @@
+{
+ "Speaker 1": {
+  "name": "Candace Crawford",
+  "role": "School Board Chair - calls the meeting to order 'for December 2nd, 2026' (000), runs the agenda and every vote, is addressed as 'Madam Chair' (015, 207, 245, 300) and recognizes members by name ('Lauren' 010, 312, 479; 'Don' 182, 283, 299; 'Mike' 254, 430, 515; 'Bill' 167, 437, 469); reads a statement on the 11/5/26 Finance Committee recording (021-029); roll call ASR 'Mr. Crawford'"
+ },
+ "Speaker 2": {
+  "name": "Luke Diamond",
+  "role": "District Treasurer - called on as 'Mr. Diamond' for the treasurer's report (047) and gives it ('Miss Taylor and I met with the bank', 049); answers Madden on the emergency payroll checks (057-058). This cluster also holds Lavalette's agenda remarks and other voices, relabeled"
+ },
+ "Speaker 3": {
+  "name": "Teresa Taylor",
+  "role": "Business Administrator, SAU 6 - the treasurer hands Madden's question to her ('she can talk to that', 063) and the chair calls 'Miss Taylor' for the finance report (070); describes her own clean-up of account descriptions and the MS-24 revenue entries; answers Lavalette on the number of school audit firms (487-497)"
+ },
+ "Speaker 4": {
+  "name": "Loren Howard",
+  "role": "School Board member; Policy Subcommittee Chair - recognized as 'Lauren' (010, 186, 312, 479); moves to table the NHSBA discussion (008); presents the policy revisions 'as chair, Policy Committee' (581) and moves each; ASR 'Lauren'"
+ },
+ "Speaker 5": {
+  "name": "Courtney Porter",
+  "role": "District staff, Courtney's Closet (title not stated) - recognized by the chair as 'Courtney' (030); quotes families calling her 'Miss Porter' (042) and announces a $10,000 check from Pierce Jewelers for Courtney's Closet (034-044)"
+ },
+ "Speaker 6": {
+  "name": "William Madden",
+  "role": "School Board member; Capital Improvement chair - recognized as 'Mr. Madden' (055, 261) and 'Bill' (167, 437, 469); the superintendent answers 'So, Mr. Madden' (273); asks about vouchers, payroll checks and the auditor search"
+ },
+ "Speaker 7": {
+  "name": "Unidentified",
+  "role": "Short interjections ('Thank you', 'Okay', 'I'm done') from around the table; speaker not determinable except where relabeled"
+ },
+ "Speaker 8": {
+  "name": "Tim Broadrick",
+  "role": "Superintendent, SAU 6 - addressed as 'doctor' (144) and 'Doctor Broderick' (246, 282); gives the curriculum and superintendent's reports and says he is covering the curriculum director's and special education director's duties (169); the Tech Center presentation with Michelle Herrington (324-449); ASR 'Broderick', 'Roderick'"
+ },
+ "Speaker 9": {
+  "name": "Don Lavalette",
+  "role": "School Board member; Policy Subcommittee - recognized as 'Don' (182, 299, 485); the chair says 'Don, you've proposed an alternative system' (283) after this voice's Viva Engage proposal (245-253) and 'I agree with what you're saying, Don' (315) after his toilet-training remarks (300-311); Petrin says 'Like Don said, I'm one of seven' (433), this voice's phrase at 226 and 309"
+ },
+ "Speaker 10": {
+  "name": "Michael Petrin",
+  "role": "School Board Vice Chair - recognized as 'Mike' (254, 430, 515); Madden says 'I think Mike already summarize it' (521) after this voice's audit remarks (516-519); seconds several policy motions"
+ },
+ "Speaker 11": {
+  "name": "Michelle Herrington",
+  "role": "Principal, Sugar River Valley Regional Technical Center - introduced by the superintendent ('So you all know Michelle Harrington', 320); addressed as 'Michelle' by Lavalette (435) and Madden (438); reports on work-based learning, middle-school exploratory and the LNA equipment grant; ASR 'Harrington'"
+ },
+ "Speaker 12": {
+  "name": "Unidentified",
+  "role": "Catch-all cluster of short fragments from several voices; speaker not determinable except where relabeled"
+ },
+ "Speaker 13": {
+  "name": "Unidentified",
+  "role": "Short fragments during the policy votes ('Yep', 'Okay', 'Aye'); speaker not determinable except where relabeled"
+ },
+ "__overrides__": {
+  "001": {
+   "name": "Unidentified",
+   "role": "Room recitation of the Pledge of Allegiance"
+  },
+  "003": {
+   "name": "Noelle Kronberg",
+   "role": "Clerk (probable) - reads the roll call ('William Madden'); the members' 'Here' answers are in the same row. The clerk is present: Lavalette thanks 'Noel' for last meeting's minutes (015) and Howard defers to 'what Noel said' (585). Diarized with the Business Administrator"
+  },
+  "009": {
+   "name": "Unidentified",
+   "role": "Seconds Loren Howard's motion to table the NHSBA membership discussion; speaker not determinable"
+  },
+  "015": {
+   "name": "Don Lavalette",
+   "role": "School Board member - the chair calls 'Mr.. Lovely?' [Lavalette] for agenda changes (014) and this voice answers 'Thank you, Madam Chair', thanks 'Noel' for the minutes and asks to remove Unity from the mission statement (015-019); diarized with the treasurer"
+  },
+  "016": {
+   "name": "Don Lavalette",
+   "role": "School Board member - the chair calls 'Mr.. Lovely?' [Lavalette] for agenda changes (014) and this voice answers 'Thank you, Madam Chair', thanks 'Noel' for the minutes and asks to remove Unity from the mission statement (015-019); diarized with the treasurer"
+  },
+  "019": {
+   "name": "Don Lavalette",
+   "role": "School Board member - the chair calls 'Mr.. Lovely?' [Lavalette] for agenda changes (014) and this voice answers 'Thank you, Madam Chair', thanks 'Noel' for the minutes and asks to remove Unity from the mission statement (015-019); diarized with the treasurer"
+  },
+  "031": {
+   "name": "Unidentified",
+   "role": "Fragment ('So.') as Courtney Porter comes to the podium"
+  },
+  "046": {
+   "name": "Unidentified",
+   "role": "'Well done.' after the Courtney's Closet announcement; speaker not determinable"
+  },
+  "149": {
+   "name": "Don Lavalette",
+   "role": "School Board member - the superintendent offers the Star question to 'Mr..' (148) and this voice begins the answer that continues in Lavalette's cluster at 150; diarized with the treasurer"
+  },
+  "160": {
+   "name": "Don Lavalette",
+   "role": "School Board member - onset of his 'beautiful thing they have' remark continued at 161"
+  },
+  "183": {
+   "name": "Don Lavalette",
+   "role": "School Board member - 'Thank you' on being recognized by the chair ('Yes, Don, first', 182), his usual opening; his remark follows at 184"
+  },
+  "255": {
+   "name": "Michael Petrin",
+   "role": "School Board Vice Chair - the chair turns to 'Mike' (254) and this onset ('Two things') runs into his remarks at 256; diarized with Lavalette"
+  },
+  "425": {
+   "name": "Don Lavalette",
+   "role": "School Board member - onset of his question 'Do you need something from us to make this happen?' (426)"
+  },
+  "501": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "502": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "503": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "504": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "505": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "506": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "507": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "508": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "509": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "510": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "511": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "512": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "513": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "514": {
+   "name": "Brian Rapp",
+   "role": "School Board member - one sentence split by the diarizer across five clusters (501-514): 'some of my other experience on other boards ... the auditors come in and present directly ... I'm not willing to throw them under the bus ... It wasn't their fault, Bill'; Michael Petrin answers 'I agree with Brian' (516), and Madden replies to its 'pause midstream' (514) with 'I'm not suggesting we stop and change horses midstream' (521). Rapp told the 4 p.m. Policy Subcommittee he would be late for an EMT refresher (17759, row 337), and this is his first anchored speech of the night"
+  },
+  "520": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - agrees the audit should go out to bid 'every few years' (he describes a three-year RFP cycle at 529-531); the closing 'Bill, that was great' may be another voice handing the floor to Madden"
+  },
+  "584": {
+   "name": "Noelle Kronberg",
+   "role": "Clerk - supplies the 'second read' wording; Howard then says 'What Noel said. I'd like to make a motion to push GIC and IK to a second read' (585)"
+  },
+  "660": {
+   "name": "Unidentified",
+   "role": "Roll-call 'Yes' vote on the nonpublic motion; the clerk's name readings are not audible, so the voter cannot be identified"
+  },
+  "661": {
+   "name": "Unidentified",
+   "role": "Roll-call 'Yes' vote on the nonpublic motion; the clerk's name readings are not audible, so the voter cannot be identified"
+  },
+  "662": {
+   "name": "Unidentified",
+   "role": "Roll-call 'Yes' vote on the nonpublic motion; the clerk's name readings are not audible, so the voter cannot be identified"
+  },
+  "663": {
+   "name": "Unidentified",
+   "role": "Roll-call 'Yes' vote on the nonpublic motion; the clerk's name readings are not audible, so the voter cannot be identified"
+  },
+  "664": {
+   "name": "Unidentified",
+   "role": "Roll-call 'Yes' vote on the nonpublic motion; the clerk's name readings are not audible, so the voter cannot be identified"
+  },
+  "666": {
+   "name": "Loren Howard",
+   "role": "School Board member; Policy Subcommittee Chair - middle of his own sentence 'For reference, this is for a, d and k' (665-667); diarized with Lavalette"
+  },
+  "377": {
+   "name": "Unidentified",
+   "role": "Audience member who works in a school office ('came down to the office'); introduced by the superintendent as 'a question from the audience' (376); not named"
+  },
+  "378": {
+   "name": "Unidentified",
+   "role": "Audience member who works in a school office ('came down to the office'); introduced by the superintendent as 'a question from the audience' (376); not named"
+  },
+  "412": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent - middle of his own sentence ('I'm not talking about hiring 20 people. Talking about three'); diarized with the audience voice"
+  },
+  "447": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent - onset of 'If we actually were able to realize this vision' (448)"
+  },
+  "463": {
+   "name": "Unidentified",
+   "role": "Seconds the chair's motion to hold the deliberative session on Thursday, February 4; speaker not determinable"
+  },
+  "607": {
+   "name": "Unidentified",
+   "role": "'Second. Okay.' on the DAF motion; the chair then says 'Brian.' (608), apparently naming Brian Rapp as the seconder for the record; not confirmed"
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "Speaker 1": {
+  "name": "Loren Howard",
+  "role": "School Board member; Policy Subcommittee Chair - opens the meeting 'at 4:12' (000) and moves to approve the 8/19 and 11/4 draft minutes (001); the superintendent then tells the recording 'I just saw Lauren make the motion and Brian second it' (004); walks the committee through JICK, IMBD, IK, JJA, KLG and the new EI, FBB, FE, BGA and EG; says he has a three-year-old about to enter the schools (167); notes that KLG-R is one 'Kevin Tyson emailed us about' (141); ASR 'Lauren'"
+ },
+ "Speaker 2": {
+  "name": "Tim Broadrick",
+  "role": "Superintendent, SAU 6 - reports the minutes vote for the record (004), describes the online bullying-report form 'I tell the principal' to use (015-035), keeps the subcommittee's working-documents folder (037-055, 073-074), speaks of 'Doctor Harrington' and Theresa [Taylor] (106-117) and says the new KLG-R MOU 'was signed by myself and chief' (140). From row 239 on this cluster carries a board member instead (relabeled)"
+ },
+ "Speaker 3": {
+  "name": "Brian Rapp",
+  "role": "School Board member (Policy Subcommittee) - says the board's bullying binder 'wasn't in use when I was here before' (025-026); Rapp has said he was last on the board in 2018 (9/2/26 recording), and Broadrick names 'Brian' among the three members voting (004). The other rows in this cluster are one- and two-word reactions assigned by cluster only"
+ },
+ "Speaker 4": {
+  "name": "Unidentified",
+  "role": "Board member or other attendee - proposes an every-odd-year report cadence with a June 30 deadline (174) and recalls the old school building-aid program (194); Don Lavalette is the third Policy Subcommittee member ('all three of you', 004), but no row names this voice"
+ },
+ "Speaker 5": {
+  "name": "Unidentified",
+  "role": "Board member - raises SB 430 and its ten-business-day parent-request deadline ('a letter ... to Mrs. Jones, the high school teacher', 246); probably the same member who argues the point from 253 on (see Speaker 2's relabeled rows); not named in the recording"
+ },
+ "Speaker 6": {
+  "name": "Tim Broadrick",
+  "role": "Superintendent, SAU 6 - calls time-limit laws 'tripwires' as he does in collective bargaining (291-295) and reports on the tuition-agreement letters 'in my written report for tonight' (315-325); the same voice as Speaker 2 earlier in the meeting"
+ },
+ "__overrides__": {
+  "239": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "244": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "253": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "255": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "256": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "258": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "260": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "262": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "264": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "266": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "268": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "270": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "272": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "274": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "276": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "279": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "281": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "284": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "286": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "288": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "289": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "290": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "301": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "303": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "305": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "307": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "309": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "311": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "313": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "320": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "326": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "334": {
+   "name": "Unidentified",
+   "role": "Board member (Policy Subcommittee: Brian Rapp or Don Lavalette) - raises SB 430 and argues that the gender-identity policy's 'and' conflicts with a parent's right to information (253-290, 307: 'making sure that we don't give somebody a gotcha'). From 239 on, this cluster no longer carries the superintendent (who moves to Speaker 6 at 291) and it ends with Rapp's EMT-refresher remark (337), so this is probably Rapp, but the cluster demonstrably mixed two voices and no row here names the speaker"
+  },
+  "294": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent - middle of his own sentence ('This would be like another problem for you'), 293-295"
+  },
+  "337": {
+   "name": "Brian Rapp",
+   "role": "School Board member (Policy Subcommittee) - 'I will definitely be late. EMT refresher is still ongoing' for the board meeting that evening; the chair answers 'Well, let them know ... I'll see you. The rest of you there' (338). Broadrick names 'Brian' among the three members voting (004), and at the 12/2/26 board meeting Rapp is first heard about two hours in (17751, rows 501-514)"
+  },
+  "072": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent - onset of 'I will make you watch me do it' (073)"
+  },
+  "230": {
+   "name": "Loren Howard",
+   "role": "Policy Subcommittee Chair - completes his own sentence 'we want to bring that forward' (229-231)"
+  },
+  "134": {
+   "name": "Unidentified",
+   "role": "A member recalls that Robert Patterson (ASR 'Pattinson'), whose signature is on the old KLG-R MOU, interviewed him for a job at the start of his career; another voice reacts ('That is insane'); diarized in the chair's cluster, speaker not determinable"
+  }
+ }
+}
