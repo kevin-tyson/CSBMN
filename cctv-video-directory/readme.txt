@@ -2,34 +2,37 @@
 Contributors: kevintyson
 Requires at least: 6.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 2.0.0
 License: GPLv2 or later
 
-Search Claremont CCTV videos with program/channel filters, sorting, optional regular expressions, and corresponding school board meeting pages.
+Faceted search of the Claremont CCTV video library, flagging videos that have a page in the Claremont School Board Meeting Navigator.
 
 == Installation ==
 1. In WordPress, go to Plugins > Add New Plugin > Upload Plugin.
-2. Select cctv-video-directory.zip, install it, and activate it.
-3. Edit or create a public page. Add a Shortcode block containing:
+2. Select cctv-video-directory.zip, install it (choose "Replace current with uploaded" over an older version) and activate it.
+3. Put this in a Shortcode block or Divi Code module on a full-width page:
    [cctv_directory]
-4. Publish the page. A full-width page template is recommended.
+   On the home page it shows the short version: search, folded filters and the six newest videos. Elsewhere, [cctv_directory compact="1"] does the same.
 
-No API keys, sign-in for visitors, build tools, or separate database setup are needed. This requires a WordPress installation that permits custom plugins.
+== How it stays current ==
+assets/index.html is a complete one-page application with the whole catalog inside, so it works as soon as the plugin is active. It also works on its own, opened from disk or put on any web server.
 
-== Updating the directory ==
-The plugin includes 4,252 videos, including the October 7, 2026 school board meeting, so it works immediately.
+Once a day WordPress asks Cablecast for the 200 most recent shows, rechecks 100 older ones in rotation, and reads the Meeting Navigator index. Settings > CCTV Directory shows the result of the last refresh and has a Refresh now button. WordPress scheduled tasks depend on site visits.
 
-WordPress stores the complete directory on your server. A daily scheduled job retrieves CCTV collections and meeting pages in small steps. WordPress scheduled tasks depend on site visits; low-traffic sites should have their host schedule wp-cron.php regularly.
+Each visitor's browser also asks Cablecast for the 60 most recent shows and reads the Navigator index, so new videos and meeting pages appear even between refreshes.
 
-For an immediate source refresh, open Settings > CCTV Directory and press Refresh from CCTV. Keep that page open until it reports completion. A full refresh visits hundreds of source pages and can take several minutes. Closing the page allows scheduled tasks to continue the job, but it may take longer. The previous directory stays available until a complete refresh succeeds. Source failures leave the previous directory intact and show an administrator status message.
+If a source is unreachable the list is left as it was.
 
-Visitors search locally without waiting for a server search. Browser storage is automatic and optional; the app continues if storage is unavailable. When a changed list is available, an update notice lets visitors apply it. The visitor Update video list button reloads the latest list already published by WordPress; it does not start a source crawl. Administrators use Settings > CCTV Directory to retrieve new material from CCTV.
+== How meeting pages are matched ==
+Navigator pages are named "<show id> <title>.HTML", and the show id is the video. A page without an id is opened once and matched by the Cablecast link in its "Recording" line. Dates and titles are never used to guess.
 
 == External services ==
-Server refreshes read public metadata from https://reflect-claremont.cablecast.tv and meeting pages from https://csbmn.claremontv.org/. Thumbnails are loaded from CCTV. Watch and meeting links open the corresponding external pages. Videos are hosted by CCTV, not copied to WordPress. No search terms are sent to these services by the directory.
+Public show data and thumbnails come from https://reflect-claremont.cablecast.tv (the JSON API, not the gallery pages, which are closed to scripts). Meeting pages come from https://csbmn.claremontv.org/. Searches stay in the visitor's browser.
 
-== Display and compatibility ==
-The responsive directory is embedded in a same-origin frame to isolate it from theme styles. Use a full-width page for the best desktop layout; narrow pages, tablets and phones use the responsive layout. WordPress security plugins must allow public access to the plugin's admin-ajax.php view, manifest and catalog actions. Administrator refresh actions require administrator permission and a WordPress nonce.
-
-== Removal ==
-Deactivating stops scheduled refreshes. Saved catalog data remains in WordPress options to preserve the directory when reactivating.
+== Changelog ==
+= 2.0.0 =
+* Faceted search by program, meeting page, year and length.
+* Reads the Cablecast JSON API. The gallery pages used by 1.x have been behind a bot challenge since November 2026, which stopped every refresh.
+* Lists every show with a video, not only those in the curated galleries. 32 meetings from 2015-2018 were missing for that reason and so were never flagged.
+* Visitors no longer keep an old list in browser storage.
+* Removed: regular-expression search, the channel filter (the API does not say which channel a show is on), and the "Update video list" button.

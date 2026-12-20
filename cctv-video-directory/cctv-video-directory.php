@@ -1,99 +1,203 @@
 <?php
 /**
  * Plugin Name: CCTV Video Directory
- * Description: Searchable Claremont CCTV library with meeting navigator links, local caching and safe background refreshes. Shortcode: [cctv_directory]
- * Version: 1.0.0
+ * Description: Faceted search of the Claremont CCTV video library, flagging videos that have a page in the School Board Meeting Navigator. Shortcode: [cctv_directory]
+ * Version: 2.0.0
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Author: Kevin Tyson
  * License: GPL-2.0-or-later
  */
 if (!defined('ABSPATH')) { exit; }
-const CCTV_DIR_SOURCE = 'https://reflect-claremont.cablecast.tv';
-const CCTV_DIR_NAV = 'https://csbmn.claremontv.org/';
-function cctv_dir_seed() { static $seed; if (!$seed) {$seed=json_decode(file_get_contents(__DIR__.'/assets/catalog.json'),true);} return $seed; }
-function cctv_dir_catalog() { $c=get_option('cctv_dir_catalog');return is_array($c)&&!empty($c['rows'])?$c:cctv_dir_seed(); }
-function cctv_dir_activate() { if (!wp_next_scheduled('cctv_dir_daily')) {wp_schedule_event(time()+300,'daily','cctv_dir_daily');} }
-function cctv_dir_deactivate() {wp_clear_scheduled_hook('cctv_dir_daily');wp_clear_scheduled_hook('cctv_dir_step');delete_option('cctv_dir_job');delete_option('cctv_dir_lock');}
-register_activation_hook(__FILE__,'cctv_dir_activate');register_deactivation_hook(__FILE__,'cctv_dir_deactivate');
-function cctv_dir_http($url) {
- $host=wp_parse_url($url,PHP_URL_HOST);if(!in_array($host,array('reflect-claremont.cablecast.tv','csbmn.claremontv.org'),true)) {throw new Exception('Unexpected source host.');}
- $r=wp_safe_remote_get($url,array('timeout'=>12,'redirection'=>2,'limit_response_size'=>3000000));
- if(is_wp_error($r)||wp_remote_retrieve_response_code($r)!==200){throw new Exception('A source could not be reached. The previous directory is unchanged.');}
- return wp_remote_retrieve_body($r);
+
+const CCTV_DIR_SHOWS = 'https://reflect-claremont.cablecast.tv/cablecastapi/v1/shows?include=vod&';
+const CCTV_DIR_NAV   = 'https://csbmn.claremontv.org/';
+const CCTV_DIR_TAG   = '<script id="catalog-data" type="application/json">';
+
+// A catalog row is [show id, title, event date, seconds, thumbnail id, category, meeting page or null].
+// assets/index.html carries a complete catalog; refreshes are saved over it in an option.
+
+/** assets/index.html, split into: before the catalog, the catalog JSON, after it. */
+function cctv_dir_page() {
+    list($before, $rest) = explode(CCTV_DIR_TAG, file_get_contents(__DIR__ . '/assets/index.html'), 2);
+    list($json, $after) = explode('</script>', $rest, 2);
+    return array($before . CCTV_DIR_TAG, $json, '</script>' . $after);
 }
-function cctv_dir_source($path) {
- $html=cctv_dir_http(CCTV_DIR_SOURCE.$path);
- if(!preg_match('/window\.__remixContext = (.*?);<\/script>/s',$html,$m)){throw new Exception('CCTV changed its catalog format.');}
- $data=json_decode($m[1],true);if(empty($data['state']['loaderData'])){throw new Exception('Invalid CCTV data.');}return $data['state']['loaderData'];
+
+/** The saved catalog, or the shipped one if it is newer (first run, or after a plugin update). */
+function cctv_dir_catalog() {
+    $shipped = json_decode(cctv_dir_page()[1], true);
+    $saved = get_option('cctv_dir_catalog_v2');
+    return is_array($saved) && $saved['updated'] > $shipped['updated'] ? $saved : $shipped;
 }
-function cctv_dir_start() {
- if(get_option('cctv_dir_job')){return;}
- if(add_option('cctv_dir_job',array('phase'=>'discover','site'=>1,'groups'=>array(),'queue'=>array(),'rows'=>array(),'received'=>array(),'seen'=>array(),'links'=>array(),'done'=>0,'started'=>time()),'','no')) {
- update_option('cctv_dir_status',array('message'=>'Refreshing from CCTV…','running'=>true,'at'=>time()),false);
- if(!wp_next_scheduled('cctv_dir_step')){wp_schedule_single_event(time()+5,'cctv_dir_step');}
- }
+
+/* ---------- Refresh ---------- */
+
+function cctv_dir_get($url) {
+    $response = wp_safe_remote_get($url, array('timeout' => 30));
+    if (is_wp_error($response)) { throw new Exception($response->get_error_message()); }
+    $code = wp_remote_retrieve_response_code($response);
+    if ($code !== 200) { throw new Exception(wp_parse_url($url, PHP_URL_HOST) . ' answered HTTP ' . $code); }
+    return wp_remote_retrieve_body($response);
 }
-add_action('cctv_dir_daily','cctv_dir_start');add_action('cctv_dir_step','cctv_dir_step');
-function cctv_dir_primary_ids($html) {
- $region=$html;if(preg_match('/<header\b[^>]*>(.*?)<\/header>/is',$html,$m)){$region=$m[1];}
- if(preg_match('/<dt>\s*Recording\s*<\/dt>\s*<dd>(.*?)<\/dd>/is',$region,$r)&&preg_match('~https://reflect-claremont\.cablecast\.tv/internetchannel/show/(\d+)~',$r[1],$m)){return array((int)$m[1]);}
- preg_match_all('~https://reflect-claremont\.cablecast\.tv/internetchannel/show/(\d+)~',$region,$m);return array_values(array_unique(array_map('intval',$m[1])));
+
+/** Ask Cablecast for shows. Returns show id => row, or null for a show with no finished video. */
+function cctv_dir_shows($query) {
+    $data = json_decode(cctv_dir_get(CCTV_DIR_SHOWS . $query), true);
+    if (empty($data['shows'])) { throw new Exception('Cablecast returned no shows'); }
+    $videos = array();
+    foreach ($data['vods'] as $v) {
+        if ($v['vodState'] === 'complete' && $v['url']) { $videos[$v['show']] = $v; }
+    }
+    $rows = array();
+    foreach ($data['shows'] as $s) {
+        $v = $videos[$s['id']] ?? null;
+        $rows[$s['id']] = $v ? array($s['id'], trim($s['title']), substr($s['eventDate'], 0, 10),
+            $v['length'] ?: (int) $s['totalRunTime'], $s['thumbnail'], (int) $s['category'], null) : null;
+    }
+    return $rows;
 }
-function cctv_dir_step() {
- $lock=(int)get_option('cctv_dir_lock');if($lock&&$lock<time()-180){delete_option('cctv_dir_lock');}
- if(!add_option('cctv_dir_lock',time(),'','no')){return;}
- try {
- $job=get_option('cctv_dir_job');if(!$job){return;}
- if($job['phase']==='discover') {
-  $site=$job['site'];$data=cctv_dir_source('/internetchannel?site='.$site);$groups=$data['root']['site']['galleries']??null;
-  if(!is_array($groups)||!count($groups)){throw new Exception('CCTV returned no collections.');}
-  foreach($groups as $g){$id=(int)$g['cablecastGalleryId'];$job['groups'][$id]=array('id'=>$id,'title'=>$g['title'],'site'=>$site,'channel'=>$site===1?8:10);$job['queue'][]=array($id,1);}
-  if($site===1){$job['site']=2;}else{$job['phase']='galleries';}
- } elseif($job['phase']==='galleries') {
-  $task=array_shift($job['queue']);$id=$task[0];$page=$task[1];$g=$job['groups'][$id];
-  $d=cctv_dir_source('/internetchannel/gallery/'.$id.'?site='.$g['site'].'&page='.$page);$gallery=$d['routes/_shell.gallery.$galleryId']['gallery']??null;
-  if(!is_array($gallery)||!isset($gallery['shows'],$gallery['meta']['count'],$gallery['meta']['pageSize'])||$gallery['meta']['pageSize']<1){throw new Exception('Invalid gallery page.');}
-  $count=(int)$gallery['meta']['count'];$size=(int)$gallery['meta']['pageSize'];
-  if($page===1){$job['groups'][$id]['sourceCount']=$count;$pages=(int)ceil($count/$size);if($pages>2000){throw new Exception('Unexpected gallery size.');}for($p=2;$p<=$pages;$p++){$job['queue'][]=array($id,$p);}}
-  if($job['groups'][$id]['sourceCount']!==$count){throw new Exception('The source changed during refresh. Please try again.');}
-  $fingerprint=$id.':'.hash('sha256',wp_json_encode(array_column($gallery['shows'],'showId')));
-  if(isset($job['seen'][$fingerprint])){throw new Exception('CCTV returned a duplicate page.');}$job['seen'][$fingerprint]=true;
-  $job['received'][$id]=($job['received'][$id]??0)+count($gallery['shows']);
-  foreach($gallery['shows'] as $s){if(empty($s['vodUrl'])){continue;}$sid=(int)$s['showId'];$row=$job['rows'][$sid]??array($sid,(string)$s['title'],empty($s['thumbnailUrl'])?null:basename($s['thumbnailUrl']),array(),array());$row[3]=array_values(array_unique(array_merge($row[3],array($id))));$row[4]=array_values(array_unique(array_merge($row[4],array($g['channel']))));$job['rows'][$sid]=$row;}
-  if(!$job['queue']){
-   foreach($job['groups'] as $g){if(($job['received'][$g['id']]??0)!==$g['sourceCount']){throw new Exception('Incomplete gallery.');}}
-   if(count($job['rows'])<count(cctv_dir_catalog()['rows'])*0.8){throw new Exception('The source returned far fewer videos than expected. Previous directory retained.');}
-   $job['phase']='navigator-index';
-  }
- } elseif($job['phase']==='navigator-index') {
-  $html=cctv_dir_http(CCTV_DIR_NAV);preg_match_all('/href=["\']([^"\']+)["\']/i',$html,$m);$pages=array();
-  foreach($m[1] as $href){$href=explode('#',html_entity_decode($href,ENT_QUOTES,'UTF-8'))[0];if(strpos($href,'://')!==false||strpos($href,'//')===0||strpos($href,'..')!==false||strpos($href,'DataQualityReport')!==false||!preg_match('/\.html$/i',$href)){continue;}$pages[CCTV_DIR_NAV.ltrim($href,'/')]=true;}
-  if(!$pages){throw new Exception('The meeting navigator returned no pages.');}$job['queue']=array_keys($pages);$job['phase']='navigator';
- } elseif($job['phase']==='navigator') {
-  $url=array_shift($job['queue']);$ids=cctv_dir_primary_ids(cctv_dir_http($url));if(count($ids)===1){$job['links'][$ids[0]][]=$url;}
-  if(!$job['queue']){$job['phase']='publish';}
- } elseif($job['phase']==='publish') {
-  $rows=array_values($job['rows']);usort($rows,function($a,$b){return $b[0]<=>$a[0];});foreach($rows as &$row){$row[5]=$job['links'][$row[0]]??array();}unset($row);
-  $catalog=array('updated'=>gmdate('c'),'categories'=>array_values($job['groups']),'rows'=>$rows,'version'=>substr(hash('sha256',wp_json_encode($rows)),0,16));
-  if(!update_option('cctv_dir_catalog',$catalog,false)){throw new Exception('Could not save the refreshed directory.');}
-  update_option('cctv_dir_status',array('running'=>false,'message'=>'Updated '.number_format(count($rows)).' videos and meeting links.','at'=>time()),false);delete_option('cctv_dir_job');return;
- }
- $job['done']++;update_option('cctv_dir_job',$job,false);update_option('cctv_dir_status',array('running'=>true,'message'=>'Refreshing: '.$job['done'].' source pages processed. Current directory remains available.','at'=>time()),false);
- }catch(Exception $e){delete_option('cctv_dir_job');update_option('cctv_dir_status',array('running'=>false,'message'=>'Refresh stopped: '.$e->getMessage(),'at'=>time()),false);}
- finally{delete_option('cctv_dir_lock');if(get_option('cctv_dir_job')&&!wp_next_scheduled('cctv_dir_step')){wp_schedule_single_event(time()+5,'cctv_dir_step');}}
+
+/** Query for specific shows. Keep it to 100 ids: Cablecast answers 404 to a query over about 2,000 characters. */
+function cctv_dir_ids($ids) { return 'ids%5B%5D=' . implode('&ids%5B%5D=', $ids); }
+
+/**
+ * Every meeting page on the Navigator's index, as show id => page address.
+ * Pages are named "<show id> <title>.HTML". The few without an id are opened
+ * once and matched by the Cablecast link in their "Recording" line.
+ */
+function cctv_dir_meetings($rows) {
+    $known = array();
+    foreach ($rows as $row) { if ($row[6]) { $known[$row[6]] = $row[0]; } }
+    preg_match_all('/href="([^"#:]+\.html)["#]/i', cctv_dir_get(CCTV_DIR_NAV), $found);
+    $meetings = array();
+    foreach (array_unique($found[1]) as $href) {
+        $url = CCTV_DIR_NAV . html_entity_decode($href, ENT_QUOTES, 'UTF-8');
+        if (preg_match('/^(\d{4,})%20/', $href, $m)) {
+            $meetings[(int) $m[1]] = $url;
+        } elseif (isset($known[$url])) {
+            $meetings[$known[$url]] = $url;
+        } elseif ($href !== 'DataQualityReport.HTML'
+            && preg_match('~<dt>\s*Recording\s*</dt>\s*<dd>(?:(?!</dd>).)*?/internetchannel/show/(\d+)~is', cctv_dir_get($url), $m)) {
+            $meetings[(int) $m[1]] = $url;
+        }
+    }
+    if (!$meetings) { throw new Exception('the Meeting Navigator index listed no meetings'); }
+    return $meetings;
 }
-function cctv_dir_manifest(){nocache_headers();$c=cctv_dir_catalog();wp_send_json(array('version'=>$c['version'],'updated'=>$c['updated'],'count'=>count($c['rows']),'file'=>'catalog.'.$c['version'].'.json'));}
-function cctv_dir_download(){nocache_headers();$c=cctv_dir_catalog();$v=isset($_GET['version'])?sanitize_text_field(wp_unslash($_GET['version'])):'';if($v!==$c['version']){wp_send_json(array('error'=>'Catalog changed. Please try again.'),409);}wp_send_json($c);}
-function cctv_dir_view(){
- nocache_headers();header('Content-Type: text/html; charset='.get_bloginfo('charset'));$html=file_get_contents(__DIR__.'/assets/index.html');$c=cctv_dir_catalog();
- $html=preg_replace_callback('~<script id="catalog-data" type="application/json">.*?</script>~s',function()use($c){return '<script id="catalog-data" type="application/json">'.wp_json_encode($c,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT).'</script>';},$html);
- $config=array('manifest'=>admin_url('admin-ajax.php?action=cctv_directory_manifest'),'catalog'=>admin_url('admin-ajax.php?action=cctv_directory_catalog'),'view'=>admin_url('admin-ajax.php?action=cctv_directory_view'));
- $html=str_replace('</head>','<script>window.CCTV_WP='.wp_json_encode($config,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT).';</script></head>',$html);
- $html=str_replace('href="./"','href="'.esc_url($config['view']).'"',$html);echo $html;exit;
+
+/**
+ * Daily refresh. Cablecast and the Navigator are handled separately, so one
+ * being down never blocks the other, and a failure leaves the list as it was.
+ */
+function cctv_dir_refresh() {
+    $rows = array_column(cctv_dir_catalog()['rows'], null, 0);
+    $errors = array();
+
+    $merge = function ($shows) use (&$rows) {
+        foreach ($shows as $id => $row) {
+            if (!$row) { unset($rows[$id]); continue; }
+            $row[6] = $rows[$id][6] ?? null;
+            $rows[$id] = $row;
+        }
+    };
+
+    try {
+        $before = $rows;
+        // The 200 most recent shows: adds new videos and drops withdrawn ones.
+        $latest = cctv_dir_shows('page_size=200');
+        $since = min(array_column(array_filter($latest), 2));
+        foreach ($rows as $id => $row) {
+            if ($row[2] > $since && !array_key_exists($id, $latest)) { unset($rows[$id]); }
+        }
+        $merge($latest);
+
+        // Plus 100 older ones a day, in rotation, so the whole library is rechecked every seven weeks or so.
+        $batches = array_chunk(array_keys($rows), 100);
+        $ids = $batches[(int) (time() / DAY_IN_SECONDS) % count($batches)];
+        $merge(cctv_dir_shows(cctv_dir_ids($ids)) + array_fill_keys($ids, null));
+
+        if (count($rows) < 0.98 * count($before)) {
+            $rows = $before;
+            throw new Exception('Cablecast listed far fewer videos than before, so the old list was kept');
+        }
+    } catch (Exception $e) { $errors[] = 'Video update incomplete: ' . $e->getMessage() . '.'; }
+
+    try {
+        $meetings = cctv_dir_meetings($rows);
+        foreach ($rows as &$row) { $row[6] = null; }
+        unset($row);
+        // A meeting page whose video is not in the list yet: fetch that show by id.
+        $missing = array_diff(array_keys($meetings), array_keys($rows));
+        foreach (array_chunk($missing, 100) as $ids) { $merge(cctv_dir_shows(cctv_dir_ids($ids))); }
+        foreach ($meetings as $id => $url) { if (isset($rows[$id])) { $rows[$id][6] = $url; } }
+    } catch (Exception $e) { $errors[] = 'Meeting links not updated: ' . $e->getMessage() . '.'; }
+
+    if (count($errors) < 2) {
+        krsort($rows);
+        update_option('cctv_dir_catalog_v2', array('updated' => gmdate('Y-m-d\TH:i:s\Z'), 'rows' => array_values($rows)), false);
+    }
+    update_option('cctv_dir_status', array('at' => time(), 'errors' => $errors), false);
 }
-foreach(array('view','manifest','catalog') as $route){$fn=$route==='catalog'?'cctv_dir_download':'cctv_dir_'.$route;add_action('wp_ajax_cctv_directory_'.$route,$fn);add_action('wp_ajax_nopriv_cctv_directory_'.$route,$fn);}
-add_shortcode('cctv_directory',function(){wp_enqueue_script('cctv-directory-frame',plugins_url('assets/frame.js',__FILE__),array(),'1.0.0',true);return '<iframe class="cctv-directory-frame" title="CCTV Video Library" src="'.esc_url(admin_url('admin-ajax.php?action=cctv_directory_view')).'" style="width:100%;min-height:600px;border:0;display:block" loading="eager"></iframe>';});
-add_action('admin_menu',function(){add_options_page('CCTV Directory','CCTV Directory','manage_options','cctv-directory','cctv_dir_settings');});
-function cctv_dir_settings(){if(!current_user_can('manage_options')){return;}wp_enqueue_script('cctv-directory-admin',plugins_url('assets/admin.js',__FILE__),array(),'1.0.0',true);wp_localize_script('cctv-directory-admin','CCTV_ADMIN',array('url'=>admin_url('admin-ajax.php'),'nonce'=>wp_create_nonce('cctv_directory_admin')));$c=cctv_dir_catalog();$status=get_option('cctv_dir_status');echo '<div class="wrap"><h1>CCTV Video Directory</h1><p>Add a Shortcode block to any page and enter <code>[cctv_directory]</code>.</p><p>Available now: '.esc_html(number_format(count($c['rows']))).' videos. Directory date: '.esc_html($c['updated']).'.</p><p>Refresh retrieves the full CCTV directory and matching school board meeting pages. The existing directory stays available until a complete refresh succeeds.</p><p><button class="button button-primary" id="cctv-refresh">Refresh from CCTV</button></p><p id="cctv-admin-status" role="status">'.esc_html($status['message']??'Ready.').'</p><p>Updates also run daily through WordPress scheduled tasks. Keeping this page open during a manual refresh helps it finish faster. On low-traffic sites, your host can configure a regular WordPress cron run.</p></div>';}
-add_action('wp_ajax_cctv_directory_admin',function(){check_ajax_referer('cctv_directory_admin','nonce');if(!current_user_can('manage_options')){wp_send_json_error('Administrator access required.',403);}if(isset($_POST['start'])){cctv_dir_start();}cctv_dir_step();wp_send_json_success(get_option('cctv_dir_status',array('running'=>false,'message'=>'Ready.')));});
+
+add_action('cctv_dir_daily', 'cctv_dir_refresh');
+add_action('init', function () {
+    if (!wp_next_scheduled('cctv_dir_daily')) { wp_schedule_event(time() + 60, 'daily', 'cctv_dir_daily'); }
+});
+register_deactivation_hook(__FILE__, function () { wp_clear_scheduled_hook('cctv_dir_daily'); });
+
+/* ---------- Public page ---------- */
+
+// The page runs in a same-origin frame so the theme's styles cannot reach it.
+function cctv_dir_view() {
+    list($before, , $after) = cctv_dir_page();
+    if (!empty($_GET['compact'])) { $before = str_replace('<body>', '<body class="compact">', $before); }
+    header('Content-Type: text/html; charset=utf-8');
+    echo $before, wp_json_encode(cctv_dir_catalog(), JSON_HEX_TAG | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), $after;
+    exit;
+}
+add_action('wp_ajax_cctv_directory_view', 'cctv_dir_view');
+add_action('wp_ajax_nopriv_cctv_directory_view', 'cctv_dir_view');
+
+// [cctv_directory] is the full page; on the home page, or with compact="1", it is the short version.
+function cctv_dir_shortcode($atts) {
+    $compact = is_front_page() || !empty($atts['compact']);
+    wp_enqueue_script('cctv-directory-frame', plugins_url('assets/frame.js', __FILE__), array(), '2.0.0', true);
+    return sprintf('<iframe class="cctv-directory-frame" title="CCTV Video Library" src="%s" style="width:100%%;min-height:%dpx;border:0;display:block"></iframe>',
+        esc_url(admin_url('admin-ajax.php?action=cctv_directory_view' . ($compact ? '&compact=1' : ''))), $compact ? 280 : 600);
+}
+add_shortcode('cctv_directory', 'cctv_dir_shortcode');
+add_shortcode('cctv_directory_home', 'cctv_dir_shortcode');
+
+/* ---------- Settings > CCTV Directory ---------- */
+
+add_action('admin_menu', function () {
+    add_options_page('CCTV Directory', 'CCTV Directory', 'manage_options', 'cctv-directory', 'cctv_dir_settings');
+});
+add_action('admin_post_cctv_dir_refresh', function () {
+    check_admin_referer('cctv_dir_refresh');
+    if (!current_user_can('manage_options')) { wp_die('Administrator access required.', '', 403); }
+    cctv_dir_refresh();
+    wp_safe_redirect(admin_url('options-general.php?page=cctv-directory'));
+    exit;
+});
+function cctv_dir_settings() {
+    $catalog = cctv_dir_catalog();
+    $status = get_option('cctv_dir_status');
+    $flagged = count(array_filter(array_column($catalog['rows'], 6)));
+    ?>
+    <div class="wrap">
+        <h1>CCTV Video Directory</h1>
+        <p>Put <code>[cctv_directory]</code> in a Shortcode block or Divi Code module. On the home page it shows the short version.</p>
+        <p><?php echo esc_html(sprintf('%s videos, %s with a Meeting Navigator page. List dated %s.', number_format(count($catalog['rows'])), number_format($flagged), $catalog['updated'])); ?></p>
+        <?php if (isset($status['at'])) : ?>
+            <p><?php echo esc_html('Last refresh ' . wp_date('F j, Y g:i a', $status['at']) . ': ' . ($status['errors'] ? implode(' ', $status['errors']) : 'completed.')); ?></p>
+        <?php endif; ?>
+        <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
+            <input type="hidden" name="action" value="cctv_dir_refresh">
+            <?php wp_nonce_field('cctv_dir_refresh'); submit_button('Refresh now'); ?>
+        </form>
+        <p>The list also refreshes itself once a day.</p>
+    </div>
+    <?php
+}
