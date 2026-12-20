@@ -101,3 +101,15 @@ The 9/16/26 draft minutes (PDF in the packet folder) named two voices the transc
 - Clusters: Howard S1; Broadrick S2 for rows <=237 and S6 from 291 (a mid-meeting relabel); S2 from 239 on is a BOARD MEMBER (SB 430/JBAB debate) left Unidentified, probably Rapp (cluster ends with Rapp's 'EMT refresher' 337, named); S3 = Rapp ('wasn't in use when I was here before' 026); S4, S5 Unidentified (Lavalette not anchored).
 - Chair says KLG is 'one Kevin Tyson emailed us about' (141): disclose in any page footer.
 - ASR: 'chick'/'Jake'/'J. I see' = JICK; 'kale G'/'CL g' = KLG; 'Pattinson' = Robert Patterson; 'chief warrant'/'Wilmington Rogers' = police chief (name unverified; board 12/2 says 'Chief Wilmot'); 'Prime X' = Primex (probable); 'Katie a k'/'CDA' = KDA; 'Wethersfield' = Weathersfield; 'Gemini Notebook' as heard.
+
+## 12/12/26 Finance Committee (17777 Claremont School Board Finance Committee - 12-12-26.mp4)
+- Extracted 2026-12-20 (5 voices). Mapping: 17777 ... .speakers.json (52 auto + manual overrides). verify_dialogue.py passes (873 rows, 24827 tokens, 6 speakers). MAP.md section 327, show 17777. Packet `17. 12.12.26` has agenda + DRAFT minutes (created 12/13; machine-drafted, no seconder/author).
+- Clusters: S1 Crawford (chair); S2 Broadrick; S3 Taylor; S4 Lavalette (outsourcing analysis; 'Mr. Lavalette' 331/655; 'No, Dawn, it's all good' 551); S5 Whitney (moves nonpublic 863-869; missed 12/2). Overrides: 129, 872 Broadrick; 870 Crawford roll call; 189 Unidentified ('Don's got it' conflict).
+- Nonpublic under 91-A:3, II(a) at the end; motion letter inaudible ('roman 2 subset'); stated reason was CBA strategy on outsourcing.
+- ASR: 'Rodrigue' = Broadrick; 'Lalat'/'Dawn' = Lavalette; 'EQUALENT' = Claremont; 'auditions' = iVisions; 'Disney'/'Dysnard' = Disnard; 'Witten Wisdom' = Wit & Wisdom; 'truex calling' = TruexCullins; 'pairs' = paras; 'nhr rsa and 153s um and 319' (Lavalette's RSA cite, unverified).
+
+## 12/16/26 board (17778 Claremont School Board - 12-16-26.mp4)
+- Extracted 2026-12-20 (15 voices). Mapping: 17778 ... .speakers.json (40 overrides). verify_dialogue.py passes (765 rows, 24944 tokens, 15 speakers). MAP.md section 328, show 17778.
+- Present: Rapp, Madden, Whitney, Petrin ('Mike Patron'), Crawford; absent Howard, Lavalette, clerk Kronberg (chair read roll).
+- Clusters: S1 Crawford; S2 Madden; S3 Diamond; S4 Rapp ('on the board previously'); S5 Dr. Michael Herrington (SHS principal); S6 Whitney; S7 Hamlet Collado; S8 Michelle Herrington (SRVRTC director); S9 DeCamp; S10 Faith Norton; S11 catch-all (387-390, 392 = Petrin per Whitney 'reiterate what Mike said' 429); S12 Broadrick; S13 Taylor; S15 Amy Savage. Pledge 001-005 Unidentified; roll-call yeses 763-764 unnamed.
+- ASR: 'Dr. Breiberg'/'Mr. Edwards' = Broadrick; 'Mr. Metz'/'Mr. Hammond'/'Mr. Mann' = Madden; 'Dave Gordon' = Faith Norton; 'Harrington' = Herrington; 'Lauren'/'Lawrence' = Loren Howard; 'Povzik and Sanderson' = Plodzik & Sanderson; 'Truex Collins' = TruexCullins; 'RSA 91-843, SUBSECTION ADNC' = 91-A:3, II(a),(b),(c); '$5 billion' = $5 million deficit.

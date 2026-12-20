@@ -1,0 +1,224 @@
+{
+ "Speaker 1": {
+  "name": "Candace Crawford",
+  "role": "School Board Chair - welcomes the meeting 'for December 16th' and leads the Pledge (000), reads the attendance herself because the clerk ('Noel') is out with a sick child (006-007), runs every agenda item and vote, and is called 'Candy' by William Madden (268) and Heather Whitney (705)"
+ },
+ "Speaker 2": {
+  "name": "William Madden",
+  "role": "School Board member; Capital Improvement chair - present per the chair's roll call ('Bill Madden', 006); says 'Candy has told me that I'm the most impatient board member' (268) and presses for a written curriculum; the superintendent answers 'So I wrote a report for this meeting, Mr. Madden' (270) and Brian Rapp turns to 'Mr. Madden' (275, 318); asks the treasurer about vouchers (123-135); ASR 'Mr. Metz', 'Mr. Hammond', 'Mr. Mann'"
+ },
+ "Speaker 3": {
+  "name": "Luke Diamond",
+  "role": "District Treasurer - the chair calls 'the treasurer's report and Mr. Diamond' (086) and this voice presents it ('I passed out October's [report]', 087), listing payments for which 'I never saw the voucher' (089-110)"
+ },
+ "Speaker 4": {
+  "name": "Brian Rapp",
+  "role": "School Board member - present per the chair's roll call ('Brian Rapp', 006); speaks of 'when I was on the board previously' (261) and, as a fire officer, of the fire department's annual statutory inspections of the school buildings ('You see my report', 570-574), after Heather Whitney asks whether 'Brian could help us out' (568); the chair answers his offer with 'I'd love to do it, Brian' (602)"
+ },
+ "Speaker 5": {
+  "name": "Dr. Michael Herrington",
+  "role": "Principal, Stevens High School - the chair asks 'Dr. Harrington, would you like to go first and introduce our guest?' (007) and this voice introduces Stevens student Hamlet Collado (008-018); ASR 'Harrington'"
+ },
+ "Speaker 6": {
+  "name": "Heather Whitney",
+  "role": "School Board member; Ad Hoc Reconfiguration chair - present per the chair's roll call ('Heather Whitney', 006); says 'I wasn't here for last meeting' (552), and Whitney was absent on 12/2/26; asks 'whether or not Brian could help us' (568), says 'just to reiterate what Mike said' (429) and 'Mr. Latala's not here' [Lavalette] (403); Amy Savage answers her 'I don't know that I have a great answer for that, Heather' (719); moves to accept the Perkins IRC grant (744)"
+ },
+ "Speaker 7": {
+  "name": "Hamlet Collado",
+  "role": "Stevens High School senior and flutist, recognized for an All-State Orchestra seat - introduced by Dr. Michael Herrington as 'Hamlet Collado, who's affectionately known as Hammy' (008) and asked to 'tell them about the audition' (018); describes it himself (019-030); name spelled as on the 12/16/26 agenda ('Hamlet Collado, 2nd chair flute in NH State Orchestra')"
+ },
+ "Speaker 8": {
+  "name": "Michelle Herrington",
+  "role": "Director of SRVRTC-Claremont (title as on the 12/16/26 agenda) - the chair announces 'our next recognition is Ms. Harrington' (034) and this voice reports the $71,000+ LNA equipment and credentials grant she wrote (037-054); the chair later refers to 'the IRC role that Michelle Harrington talked about earlier' (743); ASR 'Harrington'"
+ },
+ "Speaker 9": {
+  "name": "Byron DeCamp",
+  "role": "Student representative, Stevens High School - the chair introduces the student representatives as 'Byron DeCamp and [ASR 'Dave Gordon']' (061); this voice gives the first report and hands off: 'I'm going to hand it over to Faith to talk about athletics' (066)"
+ },
+ "Speaker 10": {
+  "name": "Faith Norton",
+  "role": "Student representative, Stevens High School - takes the hand-off to 'Faith' (066) and reports athletics, clubs and the newspaper (067-081); full name from the 12/16/26 agenda ('Student Representatives' Report - Byron DeCamp & Faith Norton'); the surname is not spoken in this recording (the chair's 'Dave Gordon', 061, is an ASR garble)"
+ },
+ "Speaker 11": {
+  "name": "Unidentified",
+  "role": "Catch-all cluster of short fragments and sentence tails from several voices; speaker not determinable except where relabeled"
+ },
+ "Speaker 12": {
+  "name": "Tim Broadrick",
+  "role": "Superintendent, SAU 6 - gives the curriculum, superintendent's and budget reports; called 'Dr. Breiberg' by the chair (141) and 'Tim' (637); refers to 'Teresa and I' (112) and to 'my previous' districts; ASR 'Dr. Breiberg', 'Mr. Edwards' (635)"
+ },
+ "Speaker 13": {
+  "name": "Teresa Taylor",
+  "role": "Business Administrator, SAU 6 - answers the treasurer's voucher questions about business-office processes 'when I came' (117-168) and explains the SAU budget under HB 564 (183-186); the chair closes with 'Thank you, Theresa' (187); ASR 'Theresa'"
+ },
+ "Speaker 15": {
+  "name": "Amy Savage",
+  "role": "Human Resources Director, SAU 6 - presents the non-union compensation plan with the superintendent, who addresses her as 'Amy' (650-651); says 'I have hired about 90 people so far since July' (737) and refers to the 'HR director' role (709); full name and title from the 12/16/26 agenda ('Nonunion Employee Compensation Plan - Amy Savage, Director of Human Resources'); surname not spoken in this recording"
+ },
+ "Unknown": {
+  "name": "Unidentified",
+  "role": "Three very short segments the diarizer did not assign to any voice ('Bill?', '.', 'Sure.'); speaker not determinable"
+ },
+ "__overrides__": {
+  "001": {
+   "name": "Unidentified",
+   "role": "Room recitation of the Pledge of Allegiance"
+  },
+  "002": {
+   "name": "Unidentified",
+   "role": "Room recitation of the Pledge of Allegiance"
+  },
+  "003": {
+   "name": "Unidentified",
+   "role": "Room recitation of the Pledge of Allegiance"
+  },
+  "004": {
+   "name": "Unidentified",
+   "role": "Room recitation of the Pledge of Allegiance"
+  },
+  "005": {
+   "name": "Unidentified",
+   "role": "Room recitation of the Pledge of Allegiance"
+  },
+  "009": {
+   "name": "Dr. Michael Herrington",
+   "role": "Principal, Stevens High School - last word(s) of this speaker's own sentence from row 008; the diarizer cut the segment early and labeled the tail Speaker 4"
+  },
+  "011": {
+   "name": "Dr. Michael Herrington",
+   "role": "Principal, Stevens High School - start of his own sentence 'Not a lot of people say good morning to me' (011-013); diarized with Heather Whitney"
+  },
+  "013": {
+   "name": "Unidentified",
+   "role": "End of Dr. Herrington's sentence ('to me') and a 'Really?' from another voice; diarized with Heather Whitney"
+  },
+  "033": {
+   "name": "Unidentified",
+   "role": "'Thank you' as the student leaves; speaker not determinable"
+  },
+  "083": {
+   "name": "Candace Crawford",
+   "role": "School Board Chair - last word(s) of this speaker's own sentence from row 082; the diarizer cut the segment early and labeled the tail Speaker 10"
+  },
+  "085": {
+   "name": "Unidentified",
+   "role": "End of a sentence and 'Any other questions?' during the student reports; speaker not determinable"
+  },
+  "088": {
+   "name": "Luke Diamond",
+   "role": "District Treasurer - last word(s) of this speaker's own sentence from row 087; the diarizer cut the segment early and labeled the tail Speaker 2"
+  },
+  "095": {
+   "name": "Candace Crawford",
+   "role": "School Board Chair - last word(s) of this speaker's own sentence from row 094; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "102": {
+   "name": "Luke Diamond",
+   "role": "District Treasurer - last word(s) of this speaker's own sentence from row 101; the diarizer cut the segment early and labeled the tail Speaker 11"
+  },
+  "107": {
+   "name": "Heather Whitney",
+   "role": "School Board member; Ad Hoc Reconfiguration chair - last word(s) of this speaker's own sentence from row 106; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "301": {
+   "name": "Unidentified",
+   "role": "Fragment ('Are we going') during the curriculum exchange; diarized with a student representative, speaker not determinable"
+  },
+  "307": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 306; the diarizer cut the segment early and labeled the tail Speaker 2"
+  },
+  "313": {
+   "name": "Unidentified",
+   "role": "'wait, wait.' during the curriculum exchange; diarized with Dr. Herrington, speaker not determinable"
+  },
+  "327": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 326; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "336": {
+   "name": "Amy Savage",
+   "role": "Human Resources Director, SAU 6 - last word(s) of this speaker's own sentence from row 335; the diarizer cut the segment early and labeled the tail Speaker 6"
+  },
+  "385": {
+   "name": "Unidentified",
+   "role": "Fragment ('Yeah, sir.'); diarized with the treasurer, speaker not determinable"
+  },
+  "387": {
+   "name": "Michael Petrin",
+   "role": "School Board Vice Chair - present per the chair's roll call ('Mike Patron', 006). Heather Whitney says 'just to reiterate what Mike said, we're behind the teachers' (429) after this passage of support for teachers and principals on middle-school behavior (387-392). Diarized in the catch-all Speaker 11 cluster; this is his only anchored speech in the recording"
+  },
+  "388": {
+   "name": "Michael Petrin",
+   "role": "School Board Vice Chair - present per the chair's roll call ('Mike Patron', 006). Heather Whitney says 'just to reiterate what Mike said, we're behind the teachers' (429) after this passage of support for teachers and principals on middle-school behavior (387-392). Diarized in the catch-all Speaker 11 cluster; this is his only anchored speech in the recording"
+  },
+  "389": {
+   "name": "Michael Petrin",
+   "role": "School Board Vice Chair - present per the chair's roll call ('Mike Patron', 006). Heather Whitney says 'just to reiterate what Mike said, we're behind the teachers' (429) after this passage of support for teachers and principals on middle-school behavior (387-392). Diarized in the catch-all Speaker 11 cluster; this is his only anchored speech in the recording"
+  },
+  "390": {
+   "name": "Michael Petrin",
+   "role": "School Board Vice Chair - present per the chair's roll call ('Mike Patron', 006). Heather Whitney says 'just to reiterate what Mike said, we're behind the teachers' (429) after this passage of support for teachers and principals on middle-school behavior (387-392). Diarized in the catch-all Speaker 11 cluster; this is his only anchored speech in the recording"
+  },
+  "392": {
+   "name": "Michael Petrin",
+   "role": "School Board Vice Chair - present per the chair's roll call ('Mike Patron', 006). Heather Whitney says 'just to reiterate what Mike said, we're behind the teachers' (429) after this passage of support for teachers and principals on middle-school behavior (387-392). Diarized in the catch-all Speaker 11 cluster; this is his only anchored speech in the recording"
+  },
+  "412": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 411; the diarizer cut the segment early and labeled the tail Speaker 11"
+  },
+  "473": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 472; the diarizer cut the segment early and labeled the tail Speaker 11"
+  },
+  "488": {
+   "name": "Brian Rapp",
+   "role": "School Board member - last word(s) of this speaker's own sentence from row 487; the diarizer cut the segment early and labeled the tail Speaker 11"
+  },
+  "542": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 541; the diarizer cut the segment early and labeled the tail Speaker 11"
+  },
+  "551": {
+   "name": "Candace Crawford",
+   "role": "School Board Chair - last word(s) of this speaker's own sentence from row 550; the diarizer cut the segment early and labeled the tail Speaker 6"
+  },
+  "590": {
+   "name": "Unidentified",
+   "role": "Fragment ('READY TO MAKE IT.'); diarized with the business administrator, speaker not determinable"
+  },
+  "634": {
+   "name": "Brian Rapp",
+   "role": "School Board member - last word(s) of this speaker's own sentence from row 633; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "663": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 662; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "708": {
+   "name": "Unidentified",
+   "role": "Start of a sentence completed by Amy Savage ('your HR director, and your payroll person are all gone', 709); diarized with Michelle Herrington, speaker not determinable"
+  },
+  "732": {
+   "name": "Heather Whitney",
+   "role": "School Board member; Ad Hoc Reconfiguration chair - last word(s) of this speaker's own sentence from row 731; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "740": {
+   "name": "Unidentified",
+   "role": "Fragment ('So that's a'); diarized with the business administrator, speaker not determinable"
+  },
+  "753": {
+   "name": "Brian Rapp",
+   "role": "School Board member - last word(s) of this speaker's own sentence from row 752; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "763": {
+   "name": "Unidentified",
+   "role": "Roll-call 'Yes' votes on the nonpublic motion; the clerk was absent and no names are read aloud, so the voters cannot be identified"
+  },
+  "764": {
+   "name": "Unidentified",
+   "role": "'We are now in [nonpublic]'; diarized with a student representative, speaker not determinable (probably the chair)"
+  }
+ }
+}

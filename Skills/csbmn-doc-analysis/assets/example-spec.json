@@ -1,0 +1,77 @@
+{
+  "title": "Board Packet Analysis (EXAMPLE SPEC, NOT REAL FINDINGS)",
+  "meeting": {
+    "body": "Claremont School Board",
+    "title": "Regular Meeting",
+    "date": "2027-01-06",
+    "weekday": "Wednesday",
+    "location": "Stevens High School Library"
+  },
+  "prepared": "2027-01-03",
+  "framing": "This report is a reviewer's aid built from the documents distributed to board members before the meeting. It is not a finding of violation and not legal or accounting advice. Every item names the document and page it rests on so a reader can check it.",
+  "at_a_glance": [
+    "**Example:** the budget transfer request moves $42,000 between functions; the board must vote on it under Policy DBJ.",
+    "**Example:** the manifest total and the treasurer's warrant differ by $1,250."
+  ],
+  "scope": "Three files were supplied as names; all three were found in the packet folder and read in full.",
+  "documents": [
+    {
+      "id": "D1",
+      "title": "Agenda, Regular Meeting, January 6, 2027",
+      "file": "Agenda 1-6-27.pdf",
+      "source_url": "https://drive.google.com/file/d/EXAMPLE/view",
+      "kind": "Agenda",
+      "pages": 2,
+      "agenda_item": "All",
+      "date": "2026-12-30",
+      "purpose": "Lists the items for the meeting.",
+      "action_requested": "None by itself; it sets what the board may act on.",
+      "summary": ["Item 7b asks for approval of a budget transfer.", "Item 9 is a nonpublic session under RSA 91-A:3, II(a)."],
+      "gaps": ["No packet document is listed for item 8 (policy first reading)."]
+    },
+    {
+      "id": "D2",
+      "title": "Budget transfer request FY27-04",
+      "file": "Transfer FY27-04.xlsx",
+      "kind": "Budget transfer",
+      "pages": 1,
+      "agenda_item": "7b",
+      "purpose": "Moves appropriations between functions.",
+      "action_requested": "Approve the transfer.",
+      "summary": ["Moves $42,000 from 2321 (Superintendent) to 2720 (Transportation)."],
+      "figures": [{ "item": "Transfer amount", "value": "$42,000", "where": "sheet Summary, row 4" }]
+    }
+  ],
+  "cross_checks": [
+    { "check": "Manifest total vs. warrant", "result": "Does not tie", "detail": "Manifest $512,340.18; warrant $513,590.18; difference $1,250.00.", "docs": ["D3 p. 1", "D4 p. 6"] },
+    { "check": "Transfer nets to zero", "result": "Ties", "detail": "Debits and credits both $42,000.", "docs": ["D2"] }
+  ],
+  "flags_intro": "Severity: HIGH, likely departure from a binding rule; MEDIUM, probable process gap; OBSERVATION, notable with no confirmed rule; POSITIVE, practice beyond the minimum.",
+  "flags": [
+    {
+      "severity": "MEDIUM",
+      "title": "Example: manifest and warrant totals differ",
+      "body": ["The manifest totals $512,340.18 (D3 p. 1) and the warrant $513,590.18 (D4 p. 6). The treasurer pays only on board orders, so the board should know which figure it is approving."],
+      "docs": ["D3 p. 1", "D4 p. 6"],
+      "sources": [{ "label": "RSA 197:23-a (treasurer pays only on orders of the school board)", "url": "https://gc.nh.gov/rsa/html/XV/197/197-23-a.htm" }]
+    },
+    {
+      "severity": "POSITIVE",
+      "title": "Example: nonpublic item names its exemption on the agenda",
+      "body": ["Item 9 cites RSA 91-A:3, II(a) rather than a generic \"personnel\" label."],
+      "docs": ["D1 p. 2"],
+      "sources": [{ "label": "RSA 91-A:3", "url": "https://gc.nh.gov/rsa/html/VI/91-A/91-A-3.htm" }]
+    }
+  ],
+  "questions": [
+    { "question": "Which total is the board being asked to approve, and what is the $1,250 difference?", "why": "The two documents disagree.", "docs": ["D3", "D4"] }
+  ],
+  "absences": ["No draft minutes of the previous meeting were in the packet, though the agenda lists their approval (item 4)."],
+  "method": [
+    "Documents were read in full from the copies supplied. Laws were checked against the verified anchors in the skill's reference files; policies against the Claremont SB policy index read on 2027-01-03."
+  ],
+  "appendix": {
+    "documents": [{ "label": "D1. Agenda, Regular Meeting, January 6, 2027", "url": "https://drive.google.com/file/d/EXAMPLE/view" }],
+    "law": [{ "label": "RSA 197:23-a", "url": "https://gc.nh.gov/rsa/html/XV/197/197-23-a.htm", "note": "verified 2026-08-19" }]
+  }
+}

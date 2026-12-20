@@ -1,0 +1,232 @@
+{
+ "Speaker 1": {
+  "name": "Candace Crawford",
+  "role": "School Board Chair; presiding at this Finance Committee meeting - calls it to order for 'Saturday, December ... 12th' at 9:06 and states that Heather Whitney and Don Lavalette are present with the superintendent and business administrator (000-001); calls for the nonpublic motion ('So Heather, would you like to make a motion?', 863) and takes the roll (870); referred to as 'Candy' by Heather Whitney (303)"
+ },
+ "Speaker 2": {
+  "name": "Tim Broadrick",
+  "role": "Superintendent, SAU 6 - the chair opens with 'the Tim and Theresa show' (003); explains appropriation versus budget, the HB 1300 tax cap and staffing; describes his previous district Barnstead (169-173); addresses 'Mr. Lavalette' (331, 655), 'Heather' (344) and 'Don' (339, 551); ASR 'Rodrigue' in the roll call (001). The committee's draft minutes (packet folder 17) list him, Crawford (chair), Lavalette, Whitney and Taylor as present"
+ },
+ "Speaker 3": {
+  "name": "Teresa Taylor",
+  "role": "Business Administrator, SAU 6 - named in the chair's opening ('business administrator Theresa Taylor', 001); explains budget transfers, the open payroll positions and her staffing spreadsheet; refers to her previous district Hanover (225, 810); ASR 'Theresa'/'harissa'"
+ },
+ "Speaker 4": {
+  "name": "Don Lavalette",
+  "role": "School Board member; Finance Committee - present per the chair's roll call (001); Heather Whitney says 'what Don is talking about is looking at what we can subcontract out' (830) after this voice's custodial, maintenance and busing contracting comparisons (251-310, 828); the superintendent answers this voice with 'No, Dawn, it's all good' (551) and 'thanks for staying a step ahead, Mr. Lavalette' (655) and says 'it connects to what you're talking about, Mr. Lavalette' (331) after this voice's coordinator question (324); this voice uses 'Heather' as a third-person example (372). The draft minutes credit the custodial and transportation analysis to 'Committee Member Don Lavallette'"
+ },
+ "Speaker 5": {
+  "name": "Heather Whitney",
+  "role": "School Board member; Finance Committee - present per the chair's roll call (001); the chair asks 'So Heather, would you like to make a motion?' and this voice answers 'I'd like to make a motion' and moves to enter nonpublic (863-869), as the draft minutes record ('Member Heather Whitney moved'); says 'I hear what Candy said, but I also, Don, I want to put this out to the rest of the team' (303); says she watched part of 'the meeting that I was unable to attend' (031), and Whitney was absent from the 12/2/26 board meeting; the superintendent answers 'Here's what I don't know, Heather' (344) after this voice's question (343)"
+ },
+ "__overrides__": {
+  "008": {
+   "name": "Teresa Taylor",
+   "role": "Business Administrator, SAU 6 - last word(s) of this speaker's own sentence from row 007; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "022": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 021; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "057": {
+   "name": "Heather Whitney",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 056; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "081": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 080; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "088": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 087; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "114": {
+   "name": "Candace Crawford",
+   "role": "School Board Chair; presiding at this Finance Committee meeting - last word(s) of this speaker's own sentence from row 113; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "129": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - middle of his own sentence ('so pleased ... for the three of you, thank you so much Teresa for being here, and for everything you're doing', 128-130); diarized with Lavalette"
+  },
+  "189": {
+   "name": "Unidentified",
+   "role": "Finance Committee member - answers the superintendent's question about overspent contracted services ('It's buried in other lines'); diarized with Heather Whitney, but the superintendent replies 'Ding, ding, ding. Don's got it' (190), so the voice may be Don Lavalette's; not determinable"
+  },
+  "211": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 210; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "227": {
+   "name": "Candace Crawford",
+   "role": "School Board Chair; presiding at this Finance Committee meeting - last word(s) of this speaker's own sentence from row 226; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "232": {
+   "name": "Teresa Taylor",
+   "role": "Business Administrator, SAU 6 - last word(s) of this speaker's own sentence from row 231; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "244": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 243; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "269": {
+   "name": "Don Lavalette",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 268; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "290": {
+   "name": "Don Lavalette",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 289; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "297": {
+   "name": "Don Lavalette",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 296; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "307": {
+   "name": "Don Lavalette",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 306; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "330": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 329; the diarizer cut the segment early and labeled the tail Speaker 4"
+  },
+  "346": {
+   "name": "Candace Crawford",
+   "role": "School Board Chair; presiding at this Finance Committee meeting - last word(s) of this speaker's own sentence from row 345; the diarizer cut the segment early and labeled the tail Speaker 2"
+  },
+  "369": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 368; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "392": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 391; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "394": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 393; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "415": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 414; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "438": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 437; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "461": {
+   "name": "Teresa Taylor",
+   "role": "Business Administrator, SAU 6 - last word(s) of this speaker's own sentence from row 460; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "509": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 508; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "512": {
+   "name": "Heather Whitney",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 511; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "514": {
+   "name": "Teresa Taylor",
+   "role": "Business Administrator, SAU 6 - last word(s) of this speaker's own sentence from row 513; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "564": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 563; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "579": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 578; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "588": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 587; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "602": {
+   "name": "Don Lavalette",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 601; the diarizer cut the segment early and labeled the tail Speaker 2"
+  },
+  "613": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 612; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "623": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 622; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "645": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 644; the diarizer cut the segment early and labeled the tail Speaker 4"
+  },
+  "670": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 669; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "674": {
+   "name": "Don Lavalette",
+   "role": "School Board member; Finance Committee - last word(s) of this speaker's own sentence from row 673; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "692": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 691; the diarizer cut the segment early and labeled the tail Speaker 4"
+  },
+  "697": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 696; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "699": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 698; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "701": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 700; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "703": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 702; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "711": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 710; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "713": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 712; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "754": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 753; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "769": {
+   "name": "Teresa Taylor",
+   "role": "Business Administrator, SAU 6 - last word(s) of this speaker's own sentence from row 768; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "791": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 790; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "817": {
+   "name": "Teresa Taylor",
+   "role": "Business Administrator, SAU 6 - last word(s) of this speaker's own sentence from row 816; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "822": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 821; the diarizer cut the segment early and labeled the tail Speaker 5"
+  },
+  "832": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 831; the diarizer cut the segment early and labeled the tail Speaker 1"
+  },
+  "858": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word(s) of this speaker's own sentence from row 857; the diarizer cut the segment early and labeled the tail Speaker 3"
+  },
+  "870": {
+   "name": "Candace Crawford",
+   "role": "School Board Chair - calls the roll on the nonpublic motion ('heather says yes ... the dog says yes canada says ... yes' [Heather, Don, Candace]); the members' 'yes' answers are inside this row"
+  },
+  "872": {
+   "name": "Tim Broadrick",
+   "role": "Superintendent, SAU 6 - last word of his own sentence 'I'm going to stop the meeting recording' (871); diarized with Lavalette"
+  }
+ }
+}
